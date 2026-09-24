@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ============================================================
+  UPDATED pom.xml — adds Cucumber 7 + JUnit Platform Suite
+  to the existing smart-parking-lot project.
+
+  Replace your existing pom.xml with this file, or merge the
+  <dependency> and <plugin> blocks marked CUCUMBER NEW into
+  your existing pom.xml.
+  ============================================================
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.sahaj</groupId>
+    <artifactId>smart-parking-lot</artifactId>
+    <version>1.0.0</version>
+    <packaging>jar</packaging>
+    <name>Smart Parking Lot Rate Calculator</name>
+
+    <properties>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <!-- CUCUMBER NEW: version pin in one place -->
+        <cucumber.version>7.18.0</cucumber.version>
+    </properties>
+
+    <dependencies>
+
+        <!-- ── Existing: JUnit 5 ─────────────────────────────────────────── -->
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <version>5.10.1</version>
+            <scope>test</scope>
+        </dependency>
+
+        <!-- CUCUMBER NEW: JUnit Platform Suite (runner annotation) ────────── -->
+        <dependency>
+            <groupId>org.junit.platform</groupId>
+            <artifactId>junit-platform-suite</artifactId>
+            <version>1.10.1</version>
+            <scope>test</scope>
+        </dependency>
+
+        <!-- CUCUMBER NEW: Cucumber JUnit 5 engine ─────────────────────────── -->
+        <dependency>
+            <groupId>io.cucumber</groupId>
+            <artifactId>cucumber-junit-platform-engine</artifactId>
+            <version>${cucumber.version}</version>
+            <scope>test</scope>
+        </dependency>
+
+        <!-- CUCUMBER NEW: Cucumber Java step-definition support ────────────── -->
+        <dependency>
+            <groupId>io.cucumber</groupId>
+            <artifactId>cucumber-java</artifactId>
+            <version>${cucumber.version}</version>
+            <scope>test</scope>
+        </dependency>
+
+    </dependencies>
+
+    <build>
+        <plugins>
+
+            <!-- ── Existing: compiler ──────────────────────────────────────── -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.11.0</version>
+            </plugin>
+
+            <!-- CUCUMBER NEW: Surefire 3.2+ is required for JUnit Platform Suite -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.2.5</version>
+                <configuration>
+                    <!--
+                        JUnit Platform Suite classes are discovered automatically.
+                        CucumberComponentTest will be picked up alongside the
+                        existing JUnit 5 tests in the same `mvn test` run.
+                    -->
+                </configuration>
+            </plugin>
+
+        </plugins>
+    </build>
+</project>
