@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ec505bc3-11b6-4f9b-bcf1-ed05ccedbc99" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="24" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000061789558" />
+      <entry key="MS500" value="1.027590995296143" />
+      <entry key="S2" value="1.9855538363388596" />
+      <entry key="S5" value="3.257358203072093" />
+      <entry key="S10" value="3.9993937600343865" />
+      <entry key="S30" value="4.632561921397155" />
+      <entry key="S60" value="4.811671236565621" />
+      <entry key="M2" value="4.904653242642842" />
+      <entry key="M5" value="4.961573602613147" />
+      <entry key="M10" value="4.980738521323382" />
+      <entry key="M15" value="4.987148260678701" />
+      <entry key="M30" value="4.993568752760131" />
+      <entry key="H1" value="4.9973200760243195" />
+      <entry key="H2" value="5.175625897772772" />
+      <entry key="H4" value="8.283398453165704" />
+      <entry key="D1" value="42.93881287525639" />
+      <entry key="W1" value="62.79659139285732" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="7.338502050230908E-305" />
+      <entry key="M2" value="8.566505734680217E-153" />
+      <entry key="M5" value="1.4897777887603681E-61" />
+      <entry key="M10" value="3.860380100014986E-31" />
+      <entry key="M15" value="5.316796108057462E-21" />
+      <entry key="M30" value="7.675905891693761E-11" />
+      <entry key="H1" value="1.0520234727302517E-5" />
+      <entry key="H2" value="0.004330852936266972" />
+      <entry key="H4" value="0.09159387005313402" />
+      <entry key="D1" value="1.1935541070182656" />
+      <entry key="W1" value="1.8577131587589306" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.4861486135139056E-6" />
+      <entry key="MS500" value="0.07931213216212932" />
+      <entry key="S2" value="1.3874095098884465" />
+      <entry key="S5" value="2.9365981343030465" />
+      <entry key="S10" value="3.8203996991918565" />
+      <entry key="S30" value="4.568132578145941" />
+      <entry key="S60" value="4.778816575561543" />
+      <entry key="M2" value="4.88806236993071" />
+      <entry key="M5" value="4.954897540182088" />
+      <entry key="M10" value="4.977393832213719" />
+      <entry key="M15" value="4.984916985503323" />
+      <entry key="M30" value="4.992452373303709" />
+      <entry key="H1" value="4.996772197532416" />
+      <entry key="H2" value="5.179673234991892" />
+      <entry key="H4" value="8.374810447397916" />
+      <entry key="D1" value="44.132257560652356" />
+      <entry key="W1" value="64.65428228508608" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3JiUzVxBv6e4PmJ2R8SCaVSHTdR" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JUnit.ParkingFeeEngineTest.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/karim/IdeaProjects/smart-parking-lot/src/main/java/org/example/Main.java",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="ParkingFeeEngineTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="smart-parking-lot" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="parking.policy.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="parking.policy" />
+      <option name="MAIN_CLASS_NAME" value="parking.policy.ParkingFeeEngineTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.ParkingFeeEngineTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.25134.95" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.25134.95" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ec505bc3-11b6-4f9b-bcf1-ed05ccedbc99" name="Changes" comment="" />
+      <created>1790143647724</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1790143647724</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
